@@ -130,6 +130,13 @@ func TestProvider_BuildConfig(t *testing.T) {
 			topology:           "testdata/acl-enabled-http-traffic-split-http-route-group-topology.json",
 			wantConfig:         "testdata/acl-enabled-http-traffic-split-http-route-group-config.json",
 		},
+		{
+			desc:               "ACL enabled: HTTP service with traffic-split and multiple ports",
+			acl:                true,
+			defaultTrafficType: "http",
+			topology:           "testdata/acl-enabled-http-traffic-split-multiple-ports-topology.json",
+			wantConfig:         "testdata/acl-enabled-http-traffic-split-multiple-ports-config.json",
+		},
 	}
 
 	for _, test := range tests {

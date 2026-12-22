@@ -343,11 +343,11 @@ func (p *Provider) buildHTTPServicesAndRoutersForTrafficTarget(t *topology.Topol
 			whitelistIndirectKey := getWhitelistMiddlewareKeyFromTrafficTargetIndirect(tt)
 			cfg.HTTP.Middlewares[whitelistIndirectKey] = whitelistIndirect
 
-			rule = buildHTTPRuleFromTrafficTargetIndirect(tt, ttSvc)
+			indirectRule := buildHTTPRuleFromTrafficTargetIndirect(tt, ttSvc)
 			rtrMiddlewares = addToSliceCopy(middlewares, whitelistIndirectKey)
 
 			indirectRtrKey := getRouterKeyFromTrafficTargetIndirect(tt, svcPort.Port)
-			cfg.HTTP.Routers[indirectRtrKey] = buildHTTPRouter(rule, entrypoint, rtrMiddlewares, svcKey, priorityTrafficTargetIndirect)
+			cfg.HTTP.Routers[indirectRtrKey] = buildHTTPRouter(indirectRule, entrypoint, rtrMiddlewares, svcKey, priorityTrafficTargetIndirect)
 		}
 	}
 }
@@ -449,11 +449,11 @@ func (p *Provider) buildHTTPServiceAndRoutersForTrafficSplit(t *topology.Topolog
 			whitelistIndirectKey := getWhitelistMiddlewareKeyFromTrafficSplitIndirect(ts)
 			cfg.HTTP.Middlewares[whitelistIndirectKey] = whitelistIndirect
 
-			rule = buildHTTPRuleFromTrafficSplitIndirect(ts, tsSvc)
+			indirectRule := buildHTTPRuleFromTrafficSplitIndirect(ts, tsSvc)
 			rtrMiddlewaresindirect := addToSliceCopy(middlewares, whitelistIndirectKey)
 
 			indirectRtrKey := getRouterKeyFromTrafficSplitIndirect(ts, svcPort.Port)
-			cfg.HTTP.Routers[indirectRtrKey] = buildHTTPRouter(rule, entrypoint, rtrMiddlewaresindirect, svcKey, priorityTrafficTargetIndirect)
+			cfg.HTTP.Routers[indirectRtrKey] = buildHTTPRouter(indirectRule, entrypoint, rtrMiddlewaresindirect, svcKey, priorityTrafficTargetIndirect)
 		}
 	}
 }
