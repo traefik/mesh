@@ -51,7 +51,7 @@ type ClientMock struct {
 	splitClient  *fakesplitclient.Clientset
 }
 
-// NewClientMock create a new client mock.
+// NewClientMock creates a new client mock.
 func NewClientMock(path string) *ClientMock {
 	yamlContent, err := os.ReadFile(filepath.FromSlash("./testdata/" + path))
 	if err != nil {

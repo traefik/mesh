@@ -50,7 +50,7 @@ The traffic type can be configured by using the following annotation:
 mesh.traefik.io/traffic-type: "http"
 ```
 
-This annotation can be set to either `http`, `tcp` or `udp` and will specifies the mode for that service operation.
+This annotation can be set to either `http`, `tcp` or `udp` and will specify the mode for that service operation.
 If this annotation is not present, the mesh service will operate in the default mode specified in the static configuration.
 
 !!! Info
@@ -106,7 +106,7 @@ mesh.traefik.io/ratelimit-average: "100"
 mesh.traefik.io/ratelimit-burst: "200"
 ```
 
-These annotation sets average and burst requests per second limit for the service.
+These annotations set average and burst requests per second limit for the service.
 Please note that this value is a string, and needs to be quoted.
 
 Further details about the rate limiting can be found [here](https://doc.traefik.io/traefik/v2.0/middlewares/ratelimit/#configuration-options).
@@ -136,7 +136,7 @@ spec:
 
 In this example, we define a set of HTTP routes for our `server` application.
 
-More precisely, the `server` app is composed by two routes:
+More precisely, the `server` app is composed of two routes:
 
 - The `api` route under the `/api` path, accepting all methods.
 - The `metrics` routes under the `/metrics` path, accepting only `GET` requests.
@@ -173,7 +173,7 @@ spec:
       namespace: client
 ```
 
-In this example, we grant access to all pods running with the service account `client` under the namespace `client` to the HTTP route `api` specified by on the group `server-routes` on all pods running with the service account `server` under the namespace `server`.
+In this example, we grant access to all pods running with the service account `client` under the namespace `client` to the HTTP route `api` specified by the group `server-routes` on all pods running with the service account `server` under the namespace `server`.
 
 Any client running with the service account `client` under the `client` namespace accessing `server.server.traefik.mesh/api` is allowed to access the `/api` resource. Others will receive 404 answers from the Traefik Mesh node.
 
@@ -181,7 +181,7 @@ More information can be found [in the SMI specification](https://github.com/serv
 
 #### Traffic Splitting
 
-SMI defines the `TrafficSplit` resource which allows to direct subsets of the traffic to different services.
+SMI defines the `TrafficSplit` resource which allows directing subsets of the traffic to different services.
 
 ```yaml
 apiVersion: split.smi-spec.io/v1alpha3

@@ -45,7 +45,7 @@ Requirements:
 - `Go` v1.19+
 - Environment variable `GO111MODULE=on`
 
-One your Go environment is set up, you can build Traefik Mesh from the sources by using the `go build` command.
+Once your Go environment is set up, you can build Traefik Mesh from the sources by using the `go build` command.
 The Go compiler will build an executable for your platform.
 
 ```bash

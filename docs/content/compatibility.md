@@ -11,7 +11,7 @@ Traefik Mesh supports, [similar to Kubernetes](https://kubernetes.io/docs/setup/
 * 1.22
 * 1.23
 
-General functionality cannot be guaranted for versions older than that. However, we expect it to work with Kubernetes down to 1.11 currently.
+General functionality cannot be guaranteed for versions older than that. However, we expect it to work with Kubernetes down to 1.11 currently.
 
 ## Compatibility by Features
 

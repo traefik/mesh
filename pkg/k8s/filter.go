@@ -21,7 +21,7 @@ type namespaceName struct {
 // ResourceFilterOption adds a filtering rule to the given ResourceFilter.
 type ResourceFilterOption func(filter *ResourceFilter)
 
-// WatchNamespaces add the given namespaces to the list of namespaces to watch.
+// WatchNamespaces adds the given namespaces to the list of namespaces to watch.
 func WatchNamespaces(namespaces ...string) ResourceFilterOption {
 	return func(filter *ResourceFilter) {
 		filter.watchedNamespaces = append(filter.watchedNamespaces, namespaces...)
@@ -35,7 +35,7 @@ func IgnoreNamespaces(namespaces ...string) ResourceFilterOption {
 	}
 }
 
-// IgnoreApps add the given apps to the list of apps to ignore. An app is a Kubernetes object
+// IgnoreApps adds the given apps to the list of apps to ignore. An app is a Kubernetes object
 // with an "app" label, the name of the app being the value of the label.
 func IgnoreApps(apps ...string) ResourceFilterOption {
 	return func(filter *ResourceFilter) {
@@ -43,7 +43,7 @@ func IgnoreApps(apps ...string) ResourceFilterOption {
 	}
 }
 
-// IgnoreService adds the service to the list of service to ignore.
+// IgnoreService adds the service to the list of services to ignore.
 func IgnoreService(namespace, name string) ResourceFilterOption {
 	return func(filter *ResourceFilter) {
 		filter.ignoredServices = append(filter.ignoredServices, namespaceName{

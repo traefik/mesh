@@ -103,7 +103,7 @@ func (w *ClientWrapper) SplitClient() splitclient.Interface {
 	return w.splitClient
 }
 
-// buildClient returns a useable kubernetes client.
+// buildKubernetesClient returns a usable kubernetes client.
 func buildKubernetesClient(log logrus.FieldLogger, config *rest.Config) (*kubernetes.Clientset, error) {
 	log.Debug("Building Kubernetes Client...")
 
