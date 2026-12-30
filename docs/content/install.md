@@ -81,7 +81,7 @@ to provide a fine-grained control over instrumentation, routing and access contr
 
 ## Platform recommendations
 
-Traefik Mesh works on Kubernetes environments that conforms to the global Kubernetes specification.
+Traefik Mesh works on Kubernetes environments that conform to the global Kubernetes specification.
 That being said, we have had users encounter issues when using variants such as minikube, microk8s,
 and other development distributions.
 

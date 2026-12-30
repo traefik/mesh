@@ -14,7 +14,7 @@ Maesh has been renamed to Traefik Mesh in an effort to rename all of our product
 Through this renaming process, a couple of things changed which might be worth mentioning for a migration process.
 All areas that changed are mentioned below with the appropriate actions needed to do.
 
-Everything called Maesh references to `v1.3`, while Traefik Mesh refers to `v1.4`.
+Everything called Maesh refers to `v1.3`, while Traefik Mesh refers to `v1.4`.
 
 ### Environment Variable Prefix
 
@@ -29,7 +29,7 @@ The default configuration file name is changed from `maesh` to `traefik-mesh` as
 ### DNS Name
 
 The well known internal DNS name, to opt in into the usage of Maesh was `.maesh`.
-Now, with the rebranding process this has been changed to `traefik.mesh` and thus, you now need to use the DNS name of `servicename.servicenamespace.traefik.maesh` to opt-in into the usage of Traefik Mesh.
+Now, with the rebranding process this has been changed to `traefik.mesh` and thus, you now need to use the DNS name of `servicename.servicenamespace.traefik.mesh` to opt-in into the usage of Traefik Mesh.
 The old name `.maesh`, is deprecated and will be removed eventually.
 
 ### Docker Image Name

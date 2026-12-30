@@ -209,7 +209,7 @@ X-Forwarded-Server: traefik-mesh-proxy-w95q2
 X-Real-Ip: 10.42.2.9
 ```
 
-Note the presence of `X-Forwarded` headers as well as other instrumentation headers like `Uber-Trace-Id`, indicating than your request has been processed and instrumented by Traefik Mesh.
+Note the presence of `X-Forwarded` headers as well as other instrumentation headers like `Uber-Trace-Id`, indicating that your request has been processed and instrumented by Traefik Mesh.
 
 ## What's next
 

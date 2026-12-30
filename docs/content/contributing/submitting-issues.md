@@ -11,7 +11,7 @@ The process of sorting and checking the issues requires a lot of work. To save u
 be sure to follow the guidelines below.
 
 !!! Important "Getting Help"
-    The issue tracker is not a general support forum, but a place to report bugs and asks for new features.
+    The issue tracker is not a general support forum, but a place to report bugs and ask for new features.
     For end-user related support questions, use the [Traefik Mesh community forum](https://community.traefik.io/c/traefik-mesh).
 
 ## Issue Title

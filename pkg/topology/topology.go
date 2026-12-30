@@ -153,7 +153,7 @@ func (s *Service) AddError(err error) {
 	s.Errors = append(s.Errors, err.Error())
 }
 
-// ServiceTrafficTarget represents a TrafficTarget applied a on Service. TrafficTargets have a Destination service
+// ServiceTrafficTarget represents a TrafficTarget applied on a Service. TrafficTargets have a Destination service
 // account. This service account can be set on many pods, each of them, potentially accessible through different services.
 // A ServiceTrafficTarget is a TrafficTarget for a Service which exposes a Pod which has the TrafficTarget Destination
 // service-account.

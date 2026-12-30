@@ -126,7 +126,7 @@ func (t *Tool) exec(args []string) ([]byte, error) {
 
 	output, err := cmd.CombinedOutput()
 	if err != nil {
-		return []byte{}, fmt.Errorf("unable execute command 'kubectl %s' - output %s: %w", strings.Join(args, " "), output, err)
+		return []byte{}, fmt.Errorf("unable to execute command 'kubectl %s' - output %s: %w", strings.Join(args, " "), output, err)
 	}
 
 	return output, nil

@@ -11,7 +11,7 @@ always welcome!
 !!! Question "Where to Go Next?"
     If you want to:
 
-    - Propose and idea, request a feature a report a bug,
+    - Propose an idea, request a feature or report a bug,
       read the page [Submitting Issues](./submitting-issues.md).
     - Discover how to make an efficient contribution,
       read the page [Submitting Pull Requests](./submitting-pull-requests.md).

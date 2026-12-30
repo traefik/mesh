@@ -10,7 +10,7 @@ type Safe struct {
 	lock  sync.RWMutex
 }
 
-// New create a new Safe instance given a value.
+// New creates a new Safe instance given a value.
 func New(value interface{}) *Safe {
 	return &Safe{value: value}
 }
